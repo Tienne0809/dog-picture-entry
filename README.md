@@ -10,11 +10,9 @@ on [make.fun](https://make.fun).
 
 ## The picture
 
-A golden retriever puppy peeking over a light wooden edge, front paws
-resting on it, a tiny orange autumn leaf resting on its head — head tilted,
-huge dark glossy eyes on the camera, warm golden-hour light on a clean
-cream background. One clear subject, no text, no watermark, no caption.
-The portrait stands on its own as an image.
+A golden retriever puppy, head tilted, huge dark glossy eyes on the camera,
+warm golden-hour light on a clean cream background — one clear subject, no
+text, no watermark, no caption. The portrait stands on its own as an image.
 
 ## How it runs
 
